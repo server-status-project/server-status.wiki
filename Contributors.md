@@ -1,4 +1,3 @@
-# Contributors #
 Special thank you for everyone who supports this project by coding or translating.
 
 ## Code ##
