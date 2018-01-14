@@ -5,4 +5,5 @@ Special thank you for everyone who supports this project by coding or translatin
 
 ## Translations ##
 * [Adam Fojtík (Morrelo)](http://trucksbook.eu/about) - English - proofreading
-* [ Noeasy](https://github.com/cloudse) - Chinese (simplified)
+* [Noeasy](https://github.com/cloudse) - Chinese (simplified)
+* [SigmaScorpii](https://github.com/SigmaScorpii) - Dutch
