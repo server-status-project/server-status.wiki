@@ -7,3 +7,4 @@ Special thank you for everyone who supports this project by coding or translatin
 * [Adam Fojtík (Morrelo)](http://trucksbook.eu/about) - English - proofreading
 * [Noeasy](https://github.com/cloudse) - Chinese (simplified)
 * [SigmaScorpii](https://github.com/SigmaScorpii) - Dutch
+* [UfukArt](https://github.com/ufukart) - Turkish
