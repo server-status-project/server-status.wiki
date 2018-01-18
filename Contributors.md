@@ -8,3 +8,5 @@ Special thank you for everyone who supports this project by coding or translatin
 * [Noeasy](https://github.com/cloudse) - Chinese (simplified)
 * [SigmaScorpii](https://github.com/SigmaScorpii) - Dutch
 * [UfukArt](https://github.com/ufukart) - Turkish
+* Thomas Lambin - French
+* [Petrk94](https://github.com/petrk94) - German - 34%
