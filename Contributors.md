@@ -2,6 +2,7 @@ Special thank you for everyone who supports this project by coding or translatin
 
 ## Code ##
 * [Vojtěch Sajdl (Pryx)](https://github.com/Pryx/)
+* [UfukArt](https://github.com/ufukart) - IIS config
 
 ## Translations ##
 * [Adam Fojtík (Morrelo)](http://trucksbook.eu/about) - English - proofreading
