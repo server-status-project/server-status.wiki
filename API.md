@@ -8,5 +8,5 @@ Server status API is considered work in progress as of [ 9f7e15f](https://github
 _Returns:_ Array of JSON encoded objects / JSON encoded object
 
 **Parameters**
-* `lang` (**String**) - language you want the status strings be in [HTTP Accept-Language](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept-Language) format
+* `lang` (**String**) - language you want the status strings be in `[a-z]*([_-][A-Z]*)?` format where lowercase is language and uppercase is locale. 
 * `id` (**Int**) - id of service you want to get status of
