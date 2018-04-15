@@ -11,4 +11,4 @@ Special thank you for everyone who supports this project by coding or translatin
 * [UfukArt](https://github.com/ufukart) - Turkish
 * Thomas Lambin - French
 * [Petrk94](https://github.com/petrk94) - German
-* MrH - Spanish
+* [MrH](https://github.com/sudosu0) - Spanish
