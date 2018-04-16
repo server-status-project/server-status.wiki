@@ -10,5 +10,8 @@ After you unpack the archive and access the site, you will be greeted with a ins
 ## API
 [[Click here for API documentation|API]]
 
+## Roadmap
+[[Click here for Roadmap|Roadmap]]
+
 ## Contributors
 [[List of contributors|Contributors]]
