@@ -33,3 +33,6 @@ Special thank you for everyone who supports this project by coding or translatin
 
 * **Spanish**
   * [MrH](https://github.com/sudosu0)
+
+* **Serbian**
+  * Aleksandar Dančulović
