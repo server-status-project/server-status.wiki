@@ -3,36 +3,7 @@ Special thank you for everyone who supports this project by coding or translatin
 ## Code ##
 * [Vojtěch Sajdl (Pryx)](https://github.com/Pryx/)
 * [UfukArt](https://github.com/ufukart) - IIS config
+* [jhuesser](https://github.com/jhuesser) - some awesome pieces of code along with bugfixes
 
 ## Translations ##
-* **English**
-  * Me
-  * [Adam Fojtík (Morrelo)](http://trucksbook.eu/about) (proofreading)
-
-* **Czech**
-  * Me
-
-* **Chinese (simplified)**
-  * [Noeasy](https://github.com/cloudse)
-
-* **Dutch**
-  * [SigmaScorpii](https://github.com/SigmaScorpii)
-
-* **Turkish**
-  * [UfukArt](https://github.com/ufukart)
-
-* **French**
-  * Thomas Lambin
-  * Malik Berhili
-  * DimDim
-
-* **German**
-  * [Petrk94](https://github.com/petrk94)
-  * [Luca Lange](https://github.com/InfectedCoding)
-  * Lucas Hild
-
-* **Spanish**
-  * [MrH](https://github.com/sudosu0)
-
-* **Serbian**
-  * Aleksandar Dančulović
+Many great people contributed to translations. I will provide link to a page, where all the contributors can be seen soon :)
