@@ -1,6 +1,6 @@
 Welcome to the Server status wiki!
 ## Installation requirements
-* PHP 5.4 or newer
+* PHP 5.4 or newer with Gettext enabled
 * MYSQL 5.5 or newer
 * MYSQL user with table creation permissions
 * Write access to webroot (installer is going to create a config file)
