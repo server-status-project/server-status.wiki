@@ -7,6 +7,9 @@ Welcome to the Server status wiki!
 
 After you unpack the archive and access the site, you will be greeted with a install wizard - just fill in the required data and submit the form and you're good to go.
 
+## Troubleshooting
+[[Click here for list of common issues|Troubleshooting]]
+
 ## API
 [[Click here for API documentation|API]]
 
