@@ -1,6 +1,8 @@
 Welcome to the Server status wiki!
 ## Installation requirements
 * **PHP 5.4 or newer** with Gettext enabled
+* **Apache 2 or IIS**
+* **Nginx is also fully supported but you will need to edit your vhost manually**
 * **MYSQL 5.5 or newer**
 * **MYSQL user with table creation permissions**
 * **Write access to webroot** **only if you are using automatic procedure not required when doing a manual install.** (installer is going to create a config file & htaccess)
